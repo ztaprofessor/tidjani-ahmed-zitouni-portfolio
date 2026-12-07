@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ztaprofessor.github.io/tidjani-ahmed-zitouni-portfolio/sitemap.xml
